@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home - Waste Donation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Waste Donation & Collection</h1>
+  <p>Donate • Reuse • Make a Difference</p>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Schedule a Pickup</h2>
+    <form id="pickupForm" onsubmit="return schedulePickup(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="text" id="phone" placeholder="Phone" required>
+      <select id="itemType" required>
+        <option value="">Select item type</option>
+        <option value="Clothes">Clothes</option>
+        <option value="Food">Food</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Furniture">Furniture</option>
+        <option value="Books">Books</option>
+      </select>
+      <input type="text" id="quantity" placeholder="Quantity / Details">
+      <input type="datetime-local" id="datetime" required>
+      <input type="text" id="address" placeholder="Pickup Address">
+      <div style="display:flex;gap:0.5rem;">
+        <input id="lat" type="text" placeholder="Latitude" readonly>
+        <input id="lng" type="text" placeholder="Longitude" readonly>
+        <button type="button" onclick="fillLocation()">Use GPS</button>
+      </div>
+      <button type="submit">Schedule Pickup</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Nearby NGOs</h2>
+    <input type="text" id="ngoSearch" placeholder="Search NGOs..." onkeyup="searchNGO()">
+    <select id="filter" onchange="renderNGOs()">
+      <option value="">All</option>
+      <option value="Clothes">Clothes</option>
+      <option value="Food">Food</option>
+      <option value="Electronics">Electronics</option>
+      <option value="Furniture">Furniture</option>
+      <option value="Books">Books</option>
+    </select>
+    <div id="ngoList"></div>
+  </section>
+
+  <section>
+    <h2>Scheduled Pickups</h2>
+    <select id="statusFilter" onchange="renderPickups()">
+      <option value="All">All</option>
+      <option value="Scheduled">Scheduled</option>
+      <option value="Completed">Completed</option>
+      <option value="Cancelled">Cancelled</option>
+    </select>
+    <div id="pickups"></div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Waste Donation | Follow us: </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

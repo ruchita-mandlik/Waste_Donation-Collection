@@ -1,0 +1,100 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #f7f1e1, #d9c4aa);
+    color: #4b3832;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: linear-gradient(135deg,#d4b483,#a67c52);
+    padding: 2rem;
+    text-align: center;
+    color: #fff;
+}
+
+header h1 {
+    font-family:'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    position: relative;
+}
+
+nav a:hover, nav a.active {
+    opacity: 0.85;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+section {
+    max-width: 600px;
+    width: 100%;
+    margin: 2rem 0;
+    padding: 2rem;
+    background: rgba(255,255,255,0.85);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h2 {
+    font-family:'Playfair Display', serif;
+    margin-bottom: 1rem;
+}
+
+input, select, button, textarea {
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 0.7rem;
+    border-radius: 6px;
+    border: 1px solid #c0a68f;
+    font-size: 1rem;
+}
+
+button {
+    background: #a67c52;
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #d4b483;
+}
